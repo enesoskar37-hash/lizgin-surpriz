@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Lizgin İçin</title>
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #0e0e0e, #2a2a2a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.box {
+    width: 260px;
+    height: 260px;
+    background: #111;
+    border-radius: 24px;
+    box-shadow: 0 0 35px rgba(255,255,255,0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.box span {
+    font-size: 18px;
+    opacity: 0.85;
+}
+
+.content {
+    display: none;
+    max-width: 650px;
+    background: rgba(0,0,0,0.6);
+    padding: 35px;
+    border-radius: 28px;
+}
+
+.de {
+    margin-top: 20px;
+    font-style: italic;
+    opacity: 0.8;
+}
+</style>
+</head>
+<body>
+
+<div class="box" onclick="openBox()">
+    <span>🎁 Dokun</span>
+</div>
+
+<div class="content" id="content">
+    <h2>Lizgin’in Güzelliği</h2>
+
+    <p>
+    Lizgin,<br><br>
+    Bazen insan hiçbir şey yapmadan bile iz bırakır.<br>
+    Sen de öylesin.<br><br>
+    Güzelliğin sessiz, abartısız ama fark edilen bir şey.
+    </p>
+
+    <p class="de">
+    Lizgin,<br><br>
+    Manche Menschen hinterlassen Spuren, ohne etwas tun zu müssen.<br>
+    Du bist genau so.<br><br>
+    Deine Schönheit ist ruhig, nicht übertrieben, aber man bemerkt sie.
+    </p>
+</div>
+
+<script>
+function openBox() {
+    document.querySelector('.box').style.display = 'none';
+    document.getElementById('content').style.display = 'block';
+}
+</script>
+
+</body>
+</html>
